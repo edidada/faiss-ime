@@ -1,0 +1,23 @@
+{
+  "status": "task6-correctness-complete; calibration-preliminary",
+  "kernel_implementation_commit": "9f97a645e29c8500736e1150ae839ec5c1bcc34c",
+  "verified_source_commit": "5c77ceadf23f70d37c017c7dd78cbfed393a19c6",
+  "verification_log": "/mnt/data/lyd/vector-ime/logs/student-task6-20260905-r3",
+  "ime_cases": 1349,
+  "ime_scores": 437629,
+  "ime_mismatches": 0,
+  "scalar_cases": 100,
+  "rvv_cases": 365,
+  "cpu": 8,
+  "vlenb": 128,
+  "compiler_revision": "15.2.0-16ubuntu1bb5",
+  "calibration_rounds": 2,
+  "raw_records": 7560,
+  "measured_records": 6480,
+  "prepacked": "unsupported",
+  "fp32_faiss_integration": "not_implemented",
+  "full_student_matrix": "not_run",
+  "evidence_tgz_sha256": "94b1bc2c680163ddc99bc1ffe7fa6283f35d701803ebaaf2868a39fd2895b8d3",
+  "calibration_r1_sha256": "cd47b3d6559fc82a77da3275db2c2e2f2b34a1c5289d0da0c5eb737ccf193684",
+  "calibration_r2_sha256": "f7f8f9a4806b279ed19b1668d9c96599ddd146336c9e3463b7879548c5ac9e1f"
+}

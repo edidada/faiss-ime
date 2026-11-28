@@ -1,0 +1,21 @@
+{
+  "schema": "strong-rvv-map-analysis-v1",
+  "run_manifest_sha256": "f500d753cf121a556fc45c058cef0c6ed2df8e265eab62d20deb69d5df5dca63",
+  "raw_records": 20988,
+  "measured_records": 17490,
+  "shapes": 318,
+  "lifecycle_wins": 232,
+  "lifecycle_losses": 86,
+  "lifecycle_ge_1_2": 205,
+  "lifecycle_le_0_8": 72,
+  "lifecycle_min": 0.25601423896193376,
+  "lifecycle_median": 2.3833545465211783,
+  "lifecycle_max": 14.551292539267015,
+  "confirm_shape_count": 18,
+  "limitations": [
+    "one process per shape",
+    "five measured blocks",
+    "descriptive map only",
+    "confirm cohort required for inference"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "layout-analysis-v1",
+  "source_commit": "edb8dbbcadde1414ba4626d1dffcdc92f789bc6a",
+  "run_manifest_sha256": "d2963b4359f9da83befb0581786c63ff2b00314e0d353a955f4986b76ac96aab",
+  "raw_records": 14700,
+  "measured_records": 12600,
+  "processes": 30,
+  "groups": 420,
+  "effects": 42,
+  "unstable_cv_gt_10pct": 15,
+  "pmu_ineligible": 0,
+  "min_running_fraction": 1.0,
+  "temperature_min_millic": 58000,
+  "temperature_max_millic": 72000,
+  "max_block_seconds": 1.184350459,
+  "full_observation_seconds": 131.281058084,
+  "frequency_observation_seconds": 3.0597981,
+  "loop_seconds": 767.593876531,
+  "collector_wall_seconds": 782.7808834740426,
+  "bootstrap_draws": 2000,
+  "os_events": {
+    "minor_faults": 574,
+    "major_faults": 0,
+    "voluntary_switches": 0,
+    "involuntary_switches": 2652
+  },
+  "caveats": [
+    "process n=5; hierarchical CIs exploratory",
+    "same buffer within process, not across processes",
+    "stride-only without copy-back",
+    "PMU full API plus boundaries; not pure kernel",
+    "no cache/DRAM-frequency measurement",
+    "not observer-free saturation"
+  ]
+}

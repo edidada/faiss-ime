@@ -1,0 +1,21 @@
+{
+  "status": "allocation and workset controlled pilot complete; student paper in progress",
+  "experiment_commit": "82570952bf1babd38c426da4bfeb77b2c4fd8a25",
+  "second_round_commit": "a4235da458b31688c6f5ebe9ec2ea636d1a97097",
+  "binary_sha256": "b58c5fe8daaf368087bb081a913c3a5a9a5c538bc8d8cc915b2736b2c94da848",
+  "workspace_correctness_cases": 120,
+  "workspace_scores_checked": 12960,
+  "workspace_mismatches": 0,
+  "raw_records": 17850,
+  "measured_records": 15300,
+  "rounds": 2,
+  "evidence_archive_sha256": "f0505b05b55fbb7544b49879f390109c50d22097830933fc511bb1707bffac65",
+  "runs": {
+    "ablation-20260905-alloc-r1": "67dbf6edd066a8bf59a139c4ad4ca38dfcbf256d1f46558ffffb476dedf36df8",
+    "ablation-20260905-workset-r1": "f53450ccc6d364efe22a057fd0f419e13b8f32ad88444314a5e51c505c67035d",
+    "ablation-20260905-alloc-r2": "0d9c3bf4cd72a1638f0a34d1581364dae31f460dd0a4cc027eb934d6e4ad345c",
+    "ablation-20260905-workset-r2": "79ebfcd991fe078fb95e8f6f3fecc35d269264962145093a1dac73759bd648dd"
+  },
+  "next": ["M1/M4/tile performance ablations", "observer sensitivity and hardware PMU", "page-fault stratification with controlled first-touch", "full student matrix and manuscript"],
+  "not_claimed": ["pure allocator instruction cost", "cache-level causality", "natural episode latency from workset timed sums", "Faiss/system speedup"]
+}

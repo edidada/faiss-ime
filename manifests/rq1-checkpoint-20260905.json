@@ -1,0 +1,28 @@
+{
+  "status": "local prepacking and strengthened RVV validated; RQ1 pilot complete; student paper still in progress",
+  "experiment_v1_commit": "a4a78a8cc30c2332d628746c6e323cb4f160676f",
+  "experiment_zoom_commit": "aa6dd67ded8d4ab431a9fe5d78635c1978062bac",
+  "prepared_shapes": 125,
+  "prepared_reuses_per_shape": 3,
+  "prepared_scores_checked": 72900,
+  "prepared_mismatches": 0,
+  "rvv_accum_cases": 365,
+  "rvv_auto_cases": 365,
+  "clock": "CLOCK_MONOTONIC_RAW",
+  "raw_records": 12390,
+  "measured_records": 10620,
+  "evidence_archive_sha256": "9b5330c0942abfe48fea9504ae3f3fda357af2348d592345a9406237c730cf22",
+  "runs": {
+    "rq1-20260905-slice-r1": "4494e99fecb7e969ba15d27a9e9186de0f7659293c2ee726cc24acdbbad7f296",
+    "rq1-20260905-reuse-r1": "48a0d5780c1b72413fd67d909103edfe6cf7e7b83e57a914d8b2cbb1a5657733",
+    "rq1-20260905-slice-r2": "994dd6b2f253dc055ce9b98fceb0142f00cbba6dfb8136b978dd07afa272c627",
+    "rq1-20260905-zoom-r1": "bddc2325d037ba33780cf51361de94a36a2448270b3f3d023bab20578232172a"
+  },
+  "next_discriminating_experiments": [
+    "separate allocation from repacking with fixed buffers",
+    "control query and output active working sets when varying reuse",
+    "M1-only versus M4/tail and tile-boundary performance ablations",
+    "representative PMU followed by full student matrix"
+  ],
+  "not_claimed": ["optimal RVV", "universal reuse threshold", "cache or bandwidth causality without PMU", "FP32 Faiss end-to-end speedup"]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "student-mechanism-checkpoint-not-paper-complete",
+  "experiment_commit": "7725ecf131b6e973528854314d988484d7f9c3b4",
+  "binary_sha256": "1b8a767070ad0fdc5a0e0eb67cd06a6b225d4932cecabba1e5cb9c4fa6837767",
+  "evidence_sha256": "fe71e1c72653f6ccedb03f95512282fd22f1d417618a069bc8be4420fd40216c",
+  "raw_records": 33960,
+  "measured_records": 28980,
+  "pmu_measured_records": 180,
+  "pmu_ineligible_records": 0,
+  "schedule_test_cases": 480,
+  "schedule_scores_checked": 104976,
+  "cpu": 8,
+  "observed_frequency_khz": 1800000,
+  "unsupported_events": ["cache-references", "cache-misses"],
+  "scope": "A100-only signed INT8/IP prepared-database calls, query prep/free charged",
+  "paper1": "deferred; no Faiss or system mechanisms changed",
+  "report": "M1M4_RESULTS_20260905.md",
+  "analysis_directory": "m1m4-analysis-20260905-v1",
+  "figure_directory": "m1m4-figures-20260905-v2",
+  "next": ["full student core matrix", "observer and fixed-call overhead sensitivity", "thermal/interference capture", "A100-only resource experiment", "internal manuscript and artifact freeze"]
+}

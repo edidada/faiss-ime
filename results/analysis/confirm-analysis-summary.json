@@ -1,0 +1,20 @@
+{
+  "schema": "strong-rvv-confirm-analysis-v1",
+  "run_manifest_sha256": "6f5bec058e0a0f1456367d3da13738ef5c8875d0441c458b2666d2b3ab76e6fb",
+  "selection_sha256": "203ef271a81f9e46f99b0def0fc37d905274f2f964900031ac0460344d6bdd9f",
+  "raw_records": 34650,
+  "measured_records": 29700,
+  "shapes": 18,
+  "processes": 90,
+  "lifecycle_shape_wins": 10,
+  "lifecycle_shape_losses": 8,
+  "lifecycle_min": 0.421395798116397,
+  "lifecycle_median": 1.0421595402033632,
+  "lifecycle_max": 8.39848749272833,
+  "limitations": [
+    "18 algorithmically selected shapes plus registered anchors",
+    "process n=5",
+    "descriptive process-level statistics",
+    "no claim of globally optimal RVV implementation"
+  ]
+}

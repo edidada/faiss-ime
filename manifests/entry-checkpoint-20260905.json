@@ -1,0 +1,21 @@
+{
+  "status":"entry-observer-ablation-complete-not-paper-complete",
+  "experiment_commit":"19ad0cbbc48fe671b69fdff5575e52731930a535",
+  "branch":"student/entry-observer-20260905",
+  "raw_records":6040,
+  "timing_raw_records":5880,
+  "pmu_raw_records":160,
+  "measured_records":5160,
+  "mask_equivalence_cases":12289,
+  "identical_noncapability_objects":9,
+  "ctest_per_build":"8/8",
+  "pmu_measured_profiles":120,
+  "pmu_ineligible_profiles":0,
+  "unstable_timing_groups":1,
+  "timing_groups":168,
+  "evidence_sha256":"d88c5e54f02bee90b09b28e99bf03e019667a2b398cd27c001ab7ddfe6208f1f",
+  "report":"ENTRY_OBSERVER_RESULTS_20260905.md",
+  "unresolved":"large-shape between-process changes despite low within-process CV; cannot attribute them to guard optimization",
+  "next":["independent-process reproducibility and platform-state logging","controlled output layout/stride","low-disturbance periodic thermal observation for long loads","budgeted full matrix and manuscript"],
+  "paper1":"deferred; no Faiss or system mechanism changes"
+}

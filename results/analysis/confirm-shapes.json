@@ -1,0 +1,231 @@
+{
+  "schema": "strong-rvv-confirm-shapes-v1",
+  "selection_rule": "six registered anchors plus, for d in 32/128/768/1536 and targets 0.5/1.0/2.0, minimize abs(log(map_lifecycle_speedup/target)); tie by M,N",
+  "map_run_manifest_sha256": "f500d753cf121a556fc45c058cef0c6ed2df8e265eab62d20deb69d5df5dca63",
+  "shapes": [
+    [
+      32,
+      1,
+      8
+    ],
+    [
+      32,
+      1,
+      32
+    ],
+    [
+      32,
+      8,
+      8
+    ],
+    [
+      32,
+      64,
+      8
+    ],
+    [
+      32,
+      64,
+      8192
+    ],
+    [
+      128,
+      2,
+      8
+    ],
+    [
+      128,
+      4,
+      33
+    ],
+    [
+      128,
+      4,
+      8192
+    ],
+    [
+      128,
+      32,
+      8
+    ],
+    [
+      128,
+      64,
+      512
+    ],
+    [
+      768,
+      1,
+      512
+    ],
+    [
+      768,
+      4,
+      8
+    ],
+    [
+      768,
+      8,
+      32
+    ],
+    [
+      768,
+      16,
+      8192
+    ],
+    [
+      768,
+      32,
+      8
+    ],
+    [
+      1536,
+      2,
+      8192
+    ],
+    [
+      1536,
+      16,
+      32
+    ],
+    [
+      1536,
+      32,
+      8
+    ]
+  ],
+  "algorithmic_selections": [
+    {
+      "target_dim": 32,
+      "target_speedup": 0.5,
+      "selected_shape": [
+        32,
+        1,
+        8
+      ],
+      "observed_map_speedup": 0.6490526315789473,
+      "log_distance": 0.2609057114174087
+    },
+    {
+      "target_dim": 32,
+      "target_speedup": 1.0,
+      "selected_shape": [
+        32,
+        8,
+        8
+      ],
+      "observed_map_speedup": 1.0687064858922681,
+      "log_distance": 0.06644902548535374
+    },
+    {
+      "target_dim": 32,
+      "target_speedup": 2.0,
+      "selected_shape": [
+        32,
+        64,
+        8
+      ],
+      "observed_map_speedup": 2.158539677174005,
+      "log_distance": 0.07628473711170329
+    },
+    {
+      "target_dim": 128,
+      "target_speedup": 0.5,
+      "selected_shape": [
+        128,
+        2,
+        8
+      ],
+      "observed_map_speedup": 0.48533333333333334,
+      "log_distance": 0.029772158333670144
+    },
+    {
+      "target_dim": 128,
+      "target_speedup": 1.0,
+      "selected_shape": [
+        128,
+        32,
+        8
+      ],
+      "observed_map_speedup": 0.9943529411764706,
+      "log_distance": 0.005663063742460543
+    },
+    {
+      "target_dim": 128,
+      "target_speedup": 2.0,
+      "selected_shape": [
+        128,
+        4,
+        8192
+      ],
+      "observed_map_speedup": 2.020920202001735,
+      "log_distance": 0.010405772669210665
+    },
+    {
+      "target_dim": 768,
+      "target_speedup": 0.5,
+      "selected_shape": [
+        768,
+        4,
+        8
+      ],
+      "observed_map_speedup": 0.5206611570247934,
+      "log_distance": 0.04049136135473699
+    },
+    {
+      "target_dim": 768,
+      "target_speedup": 1.0,
+      "selected_shape": [
+        768,
+        32,
+        8
+      ],
+      "observed_map_speedup": 0.9923512034259281,
+      "log_distance": 0.00767819864149792
+    },
+    {
+      "target_dim": 768,
+      "target_speedup": 2.0,
+      "selected_shape": [
+        768,
+        8,
+        32
+      ],
+      "observed_map_speedup": 1.826595226497808,
+      "log_distance": 0.09069347861442241
+    },
+    {
+      "target_dim": 1536,
+      "target_speedup": 0.5,
+      "selected_shape": [
+        1536,
+        2,
+        8192
+      ],
+      "observed_map_speedup": 0.5015029633008835,
+      "log_distance": 0.0030014178374827374
+    },
+    {
+      "target_dim": 1536,
+      "target_speedup": 1.0,
+      "selected_shape": [
+        1536,
+        32,
+        8
+      ],
+      "observed_map_speedup": 0.9742765273311897,
+      "log_distance": 0.026060106669864955
+    },
+    {
+      "target_dim": 1536,
+      "target_speedup": 2.0,
+      "selected_shape": [
+        1536,
+        16,
+        32
+      ],
+      "observed_map_speedup": 2.01527286525457,
+      "log_distance": 0.0076074226704334275
+    }
+  ]
+}

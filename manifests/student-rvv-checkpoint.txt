@@ -1,0 +1,22 @@
+captured_local=2026-09-05T01:18:00+08:00
+host=k3
+student_repo_commit=86d4adf38077eed01fcc46d9ffff9d45826d59b0
+backend=a100-rvv
+metric=signed_int8_inner_product
+accumulator=int32
+compile_flags=-O3 -march=rv64gcv_zvfhmin -mabi=lp64d -mtune=spacemit-a100
+cpu=8
+vlenb=128
+nq=1,2,4
+nb=1,31,32,33,65
+dim=32,64,96,128,384,768
+patterns=zeros,ones,int8_extremes_alternating,seed_20260904
+matrix_cases=360
+score_comparison=exact_full_matrix
+score_mismatches=0
+guard_check=pass
+ctest=4_of_4_pass
+objdump_vle8=present
+objdump_vwmul_vv=present
+objdump_vwredsum_vs=present
+status=valid_a100_rvv_reference

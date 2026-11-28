@@ -1,0 +1,170 @@
+{
+  "schema": "student-paper-handoff-v1",
+  "files": [
+    {
+      "path": "analysis-tables/boundaries.csv",
+      "bytes": 24701,
+      "sha256": "6f2f1a5329e4359a65608d68c5f5eb4eea193ad0fa55b145fa514e7461e3a872"
+    },
+    {
+      "path": "analysis-tables/confirm-analysis-summary.json",
+      "bytes": 725,
+      "sha256": "05344b439f0a2c90b923605acf8a0669ebe77baf6fe2f2c192b49d34546cdb94"
+    },
+    {
+      "path": "analysis-tables/confirm-processes.csv",
+      "bytes": 8550,
+      "sha256": "98d0bde3354bb24b05cac0dd68661600cda52cab8766e0b9dacc7c9968fb08df"
+    },
+    {
+      "path": "analysis-tables/confirm-shapes.json",
+      "bytes": 4105,
+      "sha256": "203ef271a81f9e46f99b0def0fc37d905274f2f964900031ac0460344d6bdd9f"
+    },
+    {
+      "path": "analysis-tables/confirm-summary.csv",
+      "bytes": 4115,
+      "sha256": "a3e128880e96b908511fa0faf3d76878d66317ca29713a9b20e0164070278605"
+    },
+    {
+      "path": "analysis-tables/contrasts.csv",
+      "bytes": 136931,
+      "sha256": "7389575e45f033b3e183e77db33323f42ab511744fa746e4c717d44fc6c42dc2"
+    },
+    {
+      "path": "analysis-tables/groups.csv",
+      "bytes": 238139,
+      "sha256": "14f450bb259afa3cb4824d2fc6f674b83bc08456e59085ccd748005acf723e00"
+    },
+    {
+      "path": "analysis-tables/layout-effects.csv",
+      "bytes": 11782,
+      "sha256": "a4e3e1eaf001b347dee89ff86257a7331067ec38852b4b7e9807b144ebf1029a"
+    },
+    {
+      "path": "analysis-tables/layout-summary.json",
+      "bytes": 1112,
+      "sha256": "6fd1f63f3b6ea91c10ffd7c4dbc92d3151c7040ec8e1bddab065c7aa733c416d"
+    },
+    {
+      "path": "analysis-tables/m1m4-summary.json",
+      "bytes": 2283,
+      "sha256": "f0765436206c3297e7060175361c2bc4efc6e0e3d499df47e3e6f09f0522c86d"
+    },
+    {
+      "path": "analysis-tables/map-summary.json",
+      "bytes": 636,
+      "sha256": "e5ecf5f246435657b8bc4a992209ec8f6b25abe8fe386935b1a54115f999d107"
+    },
+    {
+      "path": "analysis-tables/map.csv",
+      "bytes": 32788,
+      "sha256": "b8828c6a851aebba57b2224eaed1cb2cc00dae0cf8984b69732cf2f2eecbce0a"
+    },
+    {
+      "path": "analysis-tables/summary.json",
+      "bytes": 636,
+      "sha256": "e5ecf5f246435657b8bc4a992209ec8f6b25abe8fe386935b1a54115f999d107"
+    },
+    {
+      "path": "DATA_INDEX.md",
+      "bytes": 2523,
+      "sha256": "57a9f5cedb120a0eb3708ad9ce2086d765e4c0bced9df56b08eb4b0396fc54e7"
+    },
+    {
+      "path": "EVIDENCE_LEDGER.md",
+      "bytes": 5950,
+      "sha256": "3b621f1c1cb54b190337df183f4a722cdeb62e394d0eac15b242a06c86afeeaa"
+    },
+    {
+      "path": "plot_student_paper.py",
+      "bytes": 12765,
+      "sha256": "378cd7cc3f80a0bd878dd672d0a464c0a5822acc0fc26645ce19d02e971e0c71"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3595,
+      "sha256": "285f6b986ea26d547d8a915dfd1897b13b2917ead59665620df57d208a7a433a"
+    },
+    {
+      "path": "RESULTS_DRAFT.md",
+      "bytes": 5723,
+      "sha256": "086d66e489ae97d387f5e0d6b49467a659b0e859ee72923f33fea977bdbd4ea9"
+    },
+    {
+      "path": "student-formal-matrix-20260909.bundle",
+      "bytes": 220871,
+      "sha256": "b3cf7f9818474a7f4a894e34babc844a93772b81b85fcf4ec01d7bdd42594243"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig1-crossover-heatmap.pdf",
+      "bytes": 41554,
+      "sha256": "e5007150c6d9d5a51611674185efd512baee3dd0161e31bec4a823a0f8b9636a"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig1-crossover-heatmap.png",
+      "bytes": 458810,
+      "sha256": "5c41d86b350b8062190a05f9ec6b3ad0c65263c42cf84707e5c3083ca46aa6c9"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig2-m-axis-crossover.pdf",
+      "bytes": 26449,
+      "sha256": "29a123ab7f66c8d443a8dd7f3f52e069def52dc06a48ba79ec9d09054b26df12"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig2-m-axis-crossover.png",
+      "bytes": 218264,
+      "sha256": "44bf05ea56fb4c91250acb9d8a5e79721790c4ebf1c333997c615c8a3c506ba1"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig3-tile-boundary.pdf",
+      "bytes": 22192,
+      "sha256": "1e3d056c7a25af8cdffa9c071f05267db77d5ee6d3f3f35a1d3f071bd42c86b1"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig3-tile-boundary.png",
+      "bytes": 93637,
+      "sha256": "0817b1cd093dde52c1a5820d2b5d7aa15d1192717bb1ee9dbaf01abdd8bdc83a"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig4-cost-scopes.pdf",
+      "bytes": 28016,
+      "sha256": "9b18d0f6b09a1d928f6dbe8100c8627d011f64d7e3136538357a74a2da6f9b4f"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig4-cost-scopes.png",
+      "bytes": 262981,
+      "sha256": "c945a8584d5a6c02beec41088707e284539f5bb0619453b7ed10000a55daf408"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig5-m1m4-pmu.pdf",
+      "bytes": 25384,
+      "sha256": "baeb9e4e71d341b0e86b930e8064c9c8abc53ce9f6b682938da20a799d71730a"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig5-m1m4-pmu.png",
+      "bytes": 103592,
+      "sha256": "b18d67241ad14cad87969105e2b66a30acbadfabb15432562c71903427081f7c"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig6-output-layout.pdf",
+      "bytes": 31198,
+      "sha256": "a987190b03985efd412d9fd9a60a9c0d27d0f8abfa1e5fdb40a7eac6ee3ae11d"
+    },
+    {
+      "path": "student-paper-figures-20260909/fig6-output-layout.png",
+      "bytes": 194309,
+      "sha256": "73341338b74a6401311c6ded18dec5db379b60e3e0a01233c97f693e385b8e8b"
+    },
+    {
+      "path": "student-paper-figures-20260909/figure-manifest.json",
+      "bytes": 1417,
+      "sha256": "b21af4ee5b466d210f63d5c1a6200f1c551ce9e7a2d19b0ea032b0830a181bc7"
+    },
+    {
+      "path": "SUPPLEMENT_CHECKLIST.md",
+      "bytes": 1784,
+      "sha256": "616c831e2267af6090fd94027311b736a7ff962aef76087e26d0af00318c5dd3"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "K3 student matrix-v1 enriched sample (coverage/cost invariants also checked by matrix_data.py)",
+  "type": "object",
+  "required": ["schema","run_id","timestamp","hostname","kernel_commit","compiler","backend","metric","dtype","dim","nq","nb","threads","cpu_list","pack_mode","warmup_count","warmup","repetition","order_slot","prepare_ns","calls_ns","release_ns","pack_ns","kernel_ns","launch_sync_ns","total_ns","checksum","expected_checksum","status","scores_checked","cycles","instructions","cache_misses","pmu_status","cpu_freq_khz","temperature_millic","environment_before","environment_after","minor_faults","major_faults","voluntary_switches","involuntary_switches"],
+  "properties": {
+    "run_id":{"type":"string","minLength":1,"pattern":"^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+    "timestamp":{"type":"string","minLength":1,"format":"date-time"},
+    "hostname":{"type":"string","minLength":1},
+    "kernel_commit":{"type":"string","pattern":"^[0-9a-f]{40}$"},
+    "compiler":{"type":"string","minLength":1},
+    "schema": {"const":"matrix-v1"},
+    "backend": {"enum":["scalar","rvv-ref","rvv-accum","rvv-auto","ime-online","ime-prepacked","ime-lifecycle"]},
+    "metric": {"const":"IP"}, "dtype": {"const":"int8"}, "threads":{"const":1}, "cpu_list":{"const":[8]},
+    "dim":{"type":"integer","minimum":32,"maximum":1536,"multipleOf":32},
+    "nq":{"type":"integer","minimum":1,"maximum":1024}, "nb":{"type":"integer","minimum":1,"maximum":8192},
+    "warmup":{"type":"boolean"},"warmup_count":{"type":"integer","minimum":0},"repetition":{"type":"integer","minimum":0},
+    "prepare_ns":{"$ref":"#/$defs/nonnegative"},"calls_ns":{"type":"integer","minimum":1},"release_ns":{"$ref":"#/$defs/nonnegative"},
+    "pack_ns":{"$ref":"#/$defs/nonnegative"},"kernel_ns":{"$ref":"#/$defs/nonnegative"},"launch_sync_ns":{"$ref":"#/$defs/nonnegative"},"total_ns":{"type":"integer","minimum":1},
+    "checksum":{"type":"string","pattern":"^[1-9][0-9]*$"},"expected_checksum":{"type":"string"},"status":{"const":"ok"},
+    "cycles":{"type":"null"},"instructions":{"type":"null"},"cache_misses":{"type":"null"},"pmu_status":{"const":"not_collected"},
+    "cpu_freq_khz":{"type":["integer","null"]},"temperature_millic":{"type":["integer","null"]},
+    "environment_before":{"$ref":"#/$defs/environment"},"environment_after":{"$ref":"#/$defs/environment"},
+    "minor_faults":{"$ref":"#/$defs/nonnegative"},"major_faults":{"$ref":"#/$defs/nonnegative"},"voluntary_switches":{"$ref":"#/$defs/nonnegative"},"involuntary_switches":{"$ref":"#/$defs/nonnegative"}
+  },
+  "$defs": {
+    "nonnegative":{"type":"integer","minimum":0},
+    "environment": {
+      "type":"object", "required":["frequency_khz","thermal_zones"],
+      "properties": {
+        "frequency_khz":{"type":["integer","null"]},
+        "thermal_zones": {
+          "type":"array",
+          "items": {
+            "type":"object", "required":["zone","type","temperature_millic"],
+            "properties": {
+              "zone":{"type":"string"}, "type":{"type":"string"},
+              "temperature_millic":{"type":["integer","null"],"minimum":-273150}
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "source_commit": "7725ecf131b6e973528854314d988484d7f9c3b4",
+  "binary_sha256": "1b8a767070ad0fdc5a0e0eb67cd06a6b225d4932cecabba1e5cb9c4fa6837767",
+  "raw_records": 33960,
+  "measured_records": 28980,
+  "pmu_measured_records": 180,
+  "pmu_ineligible_records": 0,
+  "analysis_sha256": "61cc8da3fd7082a41da0d6653b332de8a39593b429cf9feda9c8c76a4a8591e4",
+  "runs": [
+    {
+      "run_id": "m1m4-20260905-matrix-r1",
+      "samples_sha256": "6d4dbd990083107358e93558621b23522debcd2deb17745ec27ab5351f29e9b3",
+      "groups": 480,
+      "unstable_groups": 37,
+      "m4_total_wins": 67,
+      "m4_total_losses_or_ties": 13
+    },
+    {
+      "run_id": "m1m4-20260905-matrix-r2",
+      "samples_sha256": "f32cb51eff6175d26e00a3c8507b1e283c4cd925a5c35970ca76e60722e1d240",
+      "groups": 480,
+      "unstable_groups": 29,
+      "m4_total_wins": 67,
+      "m4_total_losses_or_ties": 13
+    },
+    {
+      "run_id": "m1m4-20260905-pmu-r1",
+      "samples_sha256": "1b3e979e381300bda6f4d668094be98ca9c499ae32b5d423d2ab6393c0997614",
+      "groups": 18,
+      "unstable_groups": 0,
+      "m4_total_wins": 0,
+      "m4_total_losses_or_ties": 0
+    },
+    {
+      "run_id": "m1m4-20260905-pmu-r2",
+      "samples_sha256": "8550235f0496dcf9a9c989c06733b45d8857a86584b758b0349f7cdb500f43b8",
+      "groups": 18,
+      "unstable_groups": 0,
+      "m4_total_wins": 0,
+      "m4_total_losses_or_ties": 0
+    }
+  ],
+  "limitations": [
+    "steady prepared-database call, not first-use lifecycle",
+    "warm synthetic INT8/IP on one A100 core",
+    "same input and shuffle seeds across independent processes",
+    "PMU loop profiles are distinct from single-call timing samples",
+    "all latency records retained; unscaled PMU ratios exclude running fractions below99%",
+    "exploratory paired bootstrap, 2000 resamples, 95% interval; no multiplicity correction or cross-run CI",
+    "best RVV selected from three tested implementations per shape/run; not optimal RVV",
+    "N33/N32 crosses shapes: descriptive ratios of medians, not paired-input causal intervals",
+    "instruction-requested base bytes are not DRAM traffic; cache events unsupported",
+    "small-call timings include API/clock overhead; no empty-harness subtraction"
+  ]
+}

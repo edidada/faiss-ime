@@ -1,0 +1,26 @@
+{
+  "schema": "student-paper-figures-v1",
+  "script_sha256": "378cd7cc3f80a0bd878dd672d0a464c0a5822acc0fc26645ce19d02e971e0c71",
+  "matplotlib": "3.11.1",
+  "inputs": {
+    "k3-results\\phase31\\strong-rvv-formal-map-20260909-r1-analysis\\map.csv": "b8828c6a851aebba57b2224eaed1cb2cc00dae0cf8984b69732cf2f2eecbce0a",
+    "k3-results\\phase31\\strong-rvv-formal-confirm-20260909-r1-analysis\\confirm-summary.csv": "a3e128880e96b908511fa0faf3d76878d66317ca29713a9b20e0164070278605",
+    "k3-results\\phase29\\m1m4-analysis-20260905-v1\\groups.csv": "14f450bb259afa3cb4824d2fc6f674b83bc08456e59085ccd748005acf723e00",
+    "k3-results\\phase29\\m1m4-analysis-20260905-v1\\boundaries.csv": "6f2f1a5329e4359a65608d68c5f5eb4eea193ad0fa55b145fa514e7461e3a872",
+    "k3-results\\phase31\\layout-20260909-r1-analysis\\layout-effects.csv": "a4e3e1eaf001b347dee89ff86257a7331067ec38852b4b7e9807b144ebf1029a"
+  },
+  "figures": [
+    "fig1-crossover-heatmap",
+    "fig2-m-axis-crossover",
+    "fig3-tile-boundary",
+    "fig4-cost-scopes",
+    "fig5-m1m4-pmu",
+    "fig6-output-layout"
+  ],
+  "notes": [
+    "Figure 1 and Figure 2 use the one-process-per-shape descriptive map.",
+    "Figure 4 uses medians of five process-level ratios.",
+    "Figure 5 uses existing scoped PMU evidence; cache counters were unavailable.",
+    "Figure 6 is stride-only attribution and excludes compacting copy-back."
+  ]
+}

@@ -1,0 +1,53 @@
+# Build products
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.d
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.gch
+*.pch
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large/generated experiment payloads
+raw/
+raw-large/
+datasets/
+binaries/
+*.bin
+*.ivf
+*.fvecs
+*.ivecs
+*.bvecs
+
+# Local scratch and logs
+scratch/
+tmp/
+*.log
+
+# Keep paper figures, summaries, manifests and frozen bundles tracked
+!results/
+!results/analysis/
+!results/figures/
+!archive/
+!archive/*.bundle
